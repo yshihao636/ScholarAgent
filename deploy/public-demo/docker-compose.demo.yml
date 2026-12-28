@@ -1,0 +1,29 @@
+services:
+  demo:
+    build:
+      context: ../..
+      dockerfile: deploy/public-demo/Dockerfile.demo
+      args:
+        BUILD_COMMIT_SHA: ${BUILD_COMMIT_SHA:-unknown}
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      DEMO_MODE: public_readonly
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      OPENAI_MODEL_NAME: ${OPENAI_MODEL_NAME:-}
+      DEMO_COOKIE_SECRET: ${DEMO_COOKIE_SECRET:-}
+      DEMO_ACCESS_CODE: ${DEMO_ACCESS_CODE:-}
+      DEMO_DAILY_QUOTA: ${DEMO_DAILY_QUOTA:-200}
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES:-}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-}
+    mem_limit: 512m
+    memswap_limit: 512m
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/api/health"]
+      interval: 15s
+      timeout: 3s
+      retries: 3

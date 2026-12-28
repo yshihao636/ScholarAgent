@@ -1,0 +1,10 @@
+{"text":"who?","label":"yes"}
+{"text":"why!","label":"yes"}
+{"text":"how?","label":"yes"}
+{"text":"a,b","label":"no"}
+{"text":"a.","label":"no"}
+{"text":"!","label":"no"}
+{"text":"what?","label":"yes"}
+{"text":"ok?","label":"yes"}
+{"text":"yes","label":"yes"}
+{"text":"ok.","label":"no"}

@@ -1,0 +1,52 @@
+{
+  "intent": {
+    "date": "2026-10-22",
+    "samples": 80,
+    "classes": 4,
+    "parse_failures": 2,
+    "rule_accuracy": 0.875,
+    "llm_accuracy": 0.975,
+    "auto_accuracy": 1,
+    "source": "docs/intent/benchmarks/2026-10-22_intent_eval_report.md"
+  },
+  "repo_discovery": {
+    "rounds": 3,
+    "notes": [
+      "标题混入作者，清理括号和年份",
+      "补齐 Markdown 标题字段，避免误用任务描述",
+      "HF Papers 缺仓库时回退 GitHub Search，命中 annotated-transformer"
+    ],
+    "source": "docs/papers_with_code/02_repo_discovery_validation.md"
+  },
+  "claim_evidence": {
+    "count": 30,
+    "status": "verified",
+    "date": "2026-12-25",
+    "code_sha": "12ffa1c4",
+    "dataset": "synthetic",
+    "models": [
+      "qwen-plus",
+      "qwen-flash",
+      "deepseek-v4.1-flash",
+      "qwen4-max"
+    ],
+    "highlights": "qwen-plus 与 qwen-flash 的对抗误通过均从 2/10 降至 0/10，科学危险误通过均为 0/12。科学裁决 Macro-F1 分别为 0.9492 和 1.0000。",
+    "cost": "每次正确科学裁决约为 qwen4-max 的 1/20 和 1/65。",
+    "source": "docs/evals/2026-12-25_step2a_model_eval.md"
+  },
+  "research_coding": {
+    "count": 16,
+    "status": "verified",
+    "date": "2026-12-25",
+    "code_sha": "12ffa1c4",
+    "dataset": "synthetic",
+    "models": [
+      "qwen-plus",
+      "qwen3-coder-flash",
+      "kimi-k2.7-code"
+    ],
+    "highlights": "qwen-plus 有效完成 11 题（调试 5/5、常规适配 5/5、诱导纠偏 1/1），无损回滚 2 题，符合预期拒答 3 题（含 1 题画像层前置拦截）。",
+    "cost": "单位成本分母为 11 题，每次有效完成约为 kimi-k2.7-code 的 1/26。",
+    "source": "docs/evals/2026-12-25_step2a_model_eval.md"
+  }
+}

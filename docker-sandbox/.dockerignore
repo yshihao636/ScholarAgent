@@ -1,0 +1,9 @@
+**
+!go.mod
+!go.sum
+!main.go
+!internal/**/*.go
+**/*_test.go
+**/.*
+**/*secret*
+**/*credential*

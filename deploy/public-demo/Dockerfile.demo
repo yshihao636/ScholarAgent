@@ -1,0 +1,24 @@
+FROM node:22-bookworm-slim AS ui
+WORKDIR /ui
+COPY frontend/package*.json ./
+RUN npm ci --no-audit --no-fund
+COPY frontend/ ./
+RUN --network=none npm run build && test ! -e dist/placeholder.txt
+
+FROM golang:1.26.1 AS build
+WORKDIR /src
+COPY backend/go.mod backend/go.sum ./
+RUN go mod download
+COPY backend/ ./
+COPY --from=ui /ui/dist/ webui/dist/
+ARG BUILD_COMMIT_SHA=unknown
+RUN --network=none CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X scholar-agent-backend/internal/api.buildCommitSHA=${BUILD_COMMIT_SHA}" -o /scholar-agent ./cmd/app
+
+FROM alpine:3.23
+COPY --from=build /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
+COPY --from=build /scholar-agent /usr/local/bin/scholar-agent
+ENV DEMO_MODE=public_readonly GOMEMLIMIT=384MiB GIN_MODE=release
+USER 65532:65532
+EXPOSE 8080
+HEALTHCHECK --interval=15s --timeout=3s --start-period=5s --retries=3 CMD ["wget", "-qO-", "http://127.0.0.1:8080/api/health"]
+ENTRYPOINT ["/usr/local/bin/scholar-agent"]

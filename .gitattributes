@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.jsonl text eol=lf
+backend/internal/demo/fixtures/*.json text eol=lf
+backend/internal/demo/eval_summary.json text eol=lf
+*.pdf binary
+*.png binary

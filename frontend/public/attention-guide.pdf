@@ -1,0 +1,191 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 9 0 R /MediaBox [ 0 0 360 466 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 10 0 R /MediaBox [ 0 0 360 466 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (ScholarAgent) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Attention | Reading notes) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 2 /Kids [ 4 0 R 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Length 1755
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.094118 .352941 .784314 rg
+n 0 458 360 8 re f*
+.094118 .352941 .784314 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 24 427 Tm (ScholarAgent    /    READING NOTES) Tj T* ET
+.094118 .352941 .784314 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 302 427 Tm (01 / 02) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F2 24 Tf 28.8 TL ET
+BT 1 0 0 1 24 374 Tm (How attention works) Tj T* ET
+.094118 .352941 .784314 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 24 346 Tm (A weighted mixture of values) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 24 313 Tm (Each query is compared with a set of keys.) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 24 294 Tm (The resulting scores are scaled and normalized) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 24 275 Tm (into weights. The output is a weighted sum of) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 24 256 Tm (the corresponding values.) Tj T* ET
+.933333 .956863 .988235 rg
+n 24 102 312 103 re f*
+.094118 .352941 .784314 rg
+n 24 102 3 103 re f*
+.094118 .352941 .784314 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 40 181 Tm (TRY A SMALL EXAMPLE) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 158 Tm (With weights 0.75 and 0.25, the values 2 and 6) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 141 Tm (give an output of 3. What would happen if the) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 124 Tm (two weights traded places?) Tj T* ET
+.796078 .85098 .913725 rg
+n 24 61 312 1 re f*
+.270588 .364706 .470588 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 24 39 Tm (Original reading example   /   Attention Is All You Need) Tj T* ET
+ 
+endstream
+endobj
+10 0 obj
+<<
+/Length 1793
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.094118 .352941 .784314 rg
+n 0 458 360 8 re f*
+.094118 .352941 .784314 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 24 427 Tm (ScholarAgent    /    READING NOTES) Tj T* ET
+.094118 .352941 .784314 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 302 427 Tm (02 / 02) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F2 24 Tf 28.8 TL ET
+BT 1 0 0 1 24 374 Tm (What a run can show) Tj T* ET
+.094118 .352941 .784314 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 24 346 Tm (Structural checks and task metrics) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 24 313 Tm (A shape check can show that a block accepts) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 24 294 Tm (an input and returns the expected dimensions.) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 24 275 Tm (Translation quality needs separate evidence) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 24 256 Tm (from a defined dataset and scoring procedure.) Tj T* ET
+.933333 .956863 .988235 rg
+n 24 102 312 103 re f*
+.094118 .352941 .784314 rg
+n 24 102 3 103 re f*
+.094118 .352941 .784314 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 40 181 Tm (READ THE EVIDENCE) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 158 Tm (Keep the inputs fixed. Change one component,) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 141 Tm (then compare the two runs. Which claims still) Tj T* ET
+.082353 .172549 .286275 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 124 Tm (need a trained model and a reference corpus?) Tj T* ET
+.796078 .85098 .913725 rg
+n 24 61 312 1 re f*
+.270588 .364706 .470588 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 24 39 Tm (Original reading example   /   Attention Is All You Need) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000514 00000 n 
+0000000708 00000 n 
+0000000776 00000 n 
+0000001057 00000 n 
+0000001122 00000 n 
+0000002928 00000 n 
+trailer
+<<
+/ID 
+[<732f07341008ccefe9324362f1415cd2><732f07341008ccefe9324362f1415cd2>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 11
+>>
+startxref
+4773
+%%EOF

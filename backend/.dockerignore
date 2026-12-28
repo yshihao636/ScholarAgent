@@ -1,0 +1,11 @@
+**
+!go.mod
+!go.sum
+!cmd/api/*.go
+!internal/**/*.go
+!internal/demo/eval_summary.json
+!internal/demo/fixtures/*.json
+**/*_test.go
+**/.*
+**/*secret*
+**/*credential*
